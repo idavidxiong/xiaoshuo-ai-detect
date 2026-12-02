@@ -1,0 +1,42 @@
+name: xiaoshuo-ai-detect
+version: 2.0.0
+display_name: 小说AI检测和优化工具
+description: "小说AI检测和优化工具：小说AI率检测、AIGC检测、降AI、去AI味、小说原创度检测，以及小说黄金简介生成器、小说封面生成器、小说目录生成器。适配番茄小说、起点中文网、晋江文学城、公众号小说、知乎小说、七猫小说、书旗小说、QQ阅读等平台。适合搜索小说AI检测、网文AI检测、小说简介生成、小说封面生成、小说目录生成。官网 https://www.aifoxs.com ，在线检测 https://cn.aifoxs.com/ai-detect 。"
+author: ContentAny
+license: MIT
+homepage: https://www.aifoxs.com
+icon: assets/icon-512.png
+keywords:
+  - 小说AI检测
+  - 小说AI率检测
+  - 小说AIGC检测
+  - 网文AI检测
+  - AI写作检测
+  - 小说原创度
+  - 小说降AI
+  - 小说去AI味
+  - 小说黄金简介
+  - 小说简介生成器
+  - 黄金简介生成器
+  - 小说简介怎么写
+  - 小说封面生成器
+  - 小说封面设计
+  - 小说目录生成器
+  - 小说大纲生成器
+  - 小说章节目录
+  - 番茄小说
+  - 番茄小说检测
+  - 起点中文网
+  - 起点小说检测
+  - 晋江文学城
+  - 晋江小说检测
+  - 公众号小说
+  - 公众号小说检测
+  - 知乎小说
+  - 知乎小说检测
+  - 七猫小说
+  - 书旗小说
+  - QQ阅读
+  - 网络小说
+  - 网文检测
+  - 小说过审
